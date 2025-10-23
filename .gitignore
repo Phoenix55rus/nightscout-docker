@@ -1,0 +1,25 @@
+# Чувствительные данные
+nightscout.env
+.env
+
+# Данные MongoDB
+data/
+mongo-data/
+
+# Сертификаты SSL
+certbot/
+data/certbot/
+
+# Логи
+*.log
+logs/
+
+# Временные файлы
+*.tmp
+*.swp
+*~
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
